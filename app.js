@@ -14,7 +14,7 @@ import { skillTabView, toolkitView, speakingExtras } from './views/skills.js';
 import { writingTask, handleWritingAction, handleWritingInput, isWritingLoop, writingTarget, analysisFor } from './views/writing.js';
 import { speakingHubView, runView, pronunciationView, handleSpeakingAction, handleSpeakingChange, handleSpeakingInput, speakingTick, stopSpeakingActivity, copyPromptText } from './views/speaking.js';
 
-const APP_VERSION = '0.9.1';
+const APP_VERSION = '0.9.2';
 // v0.8 tabs: one daily training that covers everything, then one tab per exam section and grammar.
 const navItems = [['home','home','Antrenman','Antrenman'],['reading','book','Reading','Reading'],['listening','headphones','Listening','Listening'],['speaking','mic','Speaking','Speaking'],['writing','pen','Writing','Writing'],['library','layers','Gramer','Gramer']];
 const phases = [

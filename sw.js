@@ -2,8 +2,8 @@
 // BUILD is the fingerprint of the cached files, written by `npm run release`; a test
 // fails when it is stale. Any change therefore yields a new cache, and all modules
 // below are cached together so HTML, JS and content stay consistent.
-const VERSION = 'v0.9.1';
-const BUILD = '032a6de51d';
+const VERSION = 'v0.9.2';
+const BUILD = '79ea6f292a';
 const PREFIX = `luma:${self.registration.scope}:`;
 const CACHE = `${PREFIX}${VERSION}-${BUILD}`;
 const ASSETS = [
