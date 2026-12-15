@@ -1,4 +1,4 @@
-# Luma — kişisel çalışma alanı (v0.9.1)
+# Luma — kişisel çalışma alanı (v0.9.2)
 
 iPhone öncelikli, çevrimdışı metin çalışmasını destekleyen, tek kullanıcılı TOEFL® hazırlık PWA'sı. Hedef tarih varsayılan olarak 15 Ocak 2027; Ayarlar'dan değişir. ETS ile bağlantılı veya ETS tarafından onaylanmış değildir.
 
@@ -60,16 +60,23 @@ git add -A && git commit -m "…" && git push
 
 `npm run release`, service worker'a önbelleğe alınan dosyaların parmak izini (`BUILD`) yazar. İçerik veya kod değiştiğinde damga değişir; telefon yeni sürümü arka planda indirir ve üstte **Güncelle** bildirimi gösterir. Bildirime dokununca çalışman kaydedilir ve HTML, JS ve içerik birlikte yenilenir. Damgayı yenilemeden pushlarsan telefon eski sürümde kalır; `npm test` bu durumu yakalar. Ayarlar → **Güncellemeyi denetle** ile elle de bakabilirsin.
 
-## Güncel envanter (v0.9)
+## Güncel envanter (v0.9.2)
 
 Bu bölüm tek güncel sayım kaynağıdır; aşağıdaki "v0.x'te yeni" bölümleri tarihsel kayıttır ve o sürümün sayılarını gösterir.
 
-- **Kelime ve kalıp destesi:** 2.156 kart. Kelimeler A2 150 · B1 317 · B2 493 · C1 377 · C2 153; 554 öbek fiil (öncelik 1: 251, 2: 264, 3: 39); 55 kalıp; 57 bağlaç. Ayrıca 134 konuşma ifadesi ve 33 temel ifade için 181 günlük alternatif (kart kimlikleri; farklı kelime sayısı değildir).
+- **Kelime ve kalıp destesi:** 2.208 kart. Kelimeler A2 150 · B1 314 · B2 490 · C1 377 · C2 153; 554 öbek fiil (öncelik 1: 251, 2: 264, 3: 39); 58 kalıp; 112 bağlaç. Ayrıca 274 konuşma ifadesi ve 33 temel ifade için 181 günlük alternatif (kart kimlikleri; farklı kelime sayısı değildir).
 - **Reading:** 24 Complete the Words metni; 8 günlük metin (2–3 soru) ve 8 akademik pasaj (~200 kelime, 5 soru).
 - **Listening:** 8 Choose a Response; 8 konuşma ve 8 duyuru (2'şer soru); 8 akademik konuşma (4 soru). Toplam 40 metin/kayıt kümesinde 126 soru; her şıkkın gerekçesi var. 5 küme ölçüm için ayrılmıştır.
 - **Writing:** 22 Build a Sentence (bağlam + çerçeve + bir fazla parça), 7 e-posta, 7 akademik tartışma.
 - **Speaking:** 4 Listen and Repeat, 4 Interview alıştırması ve 12 prova seti.
 - **Gramer:** 90 ders (21'i Tam anlatım), 368 ek alıştırma, 6 başvuru tablosu.
+
+## v0.9.2'de yeni: genel TOEFL kalıpları
+
+- **İfade bankası 134 → 274:** altı yeni işlev, her biri bir Interview soru türüne karşılık gelir: *Anlatma ve zaman akışı* (deneyim soruları: At first … but then, It turned out that, By the time …, I had already …), *Alışkanlık ve tercih* (I tend to, I'm used to, I'd rather … than, When it comes to …), *Plan ve hedef* (My goal is to, To get there, I'm …, I'm working toward), *Varsayım ve koşul* (If I were in that situation, If it were up to me, Provided that, Had I known …), *Açıklama ve kendini düzeltme* (I mean, Or rather, Let me put it another way) ve *Vurgu* (The thing is, What really matters is, Above all). Eski işlevlere de görüş, gerekçe, örnek, karşılaştırma, katılma (Academic Discussion: I see where … is coming from, but …), ekleme, temkin ve toparlama kalıpları eklendi.
+- **Bağlaçlar 57 → 112:** üç yeni işlev: *Zaman ilişkisi* (nowadays, these days, by the time, ever since, once, until), *Amaç* (in order to, so that, so as to) ve *Konu açma* (as for, when it comes to, regarding, in terms of, as far as … is concerned). Ayrıca because of, in spite of, rather than, though, still, yet, after all, given that, provided that, no matter, whether or not, unlike, in short, on balance … Her kartın kalıbı, örneği, Türkçesi ve tuzak notu var (in nowadays, at the end ↔ in the end, because of + cümle, once + will). while, eventually, as well as, hence, likewise ve in terms of kelime kartları bağlaç kartına dönüştü (kimlikleri ve ilerlemeleri korunur).
+- **Kalıplar 57 → 60:** spend … on, go on a trip, make sure.
+- **Konuşma araç kutusu ve yazma çerçeveleri:** her gruba yeni maddeler (ör. third conditional ve once + present örneği, Or rather, So, to answer your question); e-posta ve Academic Discussion adımlarına yeni seçenekler (Would you mind if I …?, Thank you in advance for your help., Building on …'s idea, I would add that …, That said, …).
 
 ## v0.9'da yeni: inceleme raporu düzeltmeleri
 

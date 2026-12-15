@@ -63,4 +63,8 @@ export const EXPRESSIONS = Object.freeze([
   ["from time to time", "ara sıra; zaman zaman", "from time to time", "I check the class forum from time to time.", "Sınıf forumuna zaman zaman bakıyorum.", ""],
   ["make friends", "arkadaş edinmek", "make friends (with sb)", "Joining a club is a good way to make friends.", "Bir kulübe katılmak arkadaş edinmenin iyi bir yoludur.", ""],
   ["keep track of", "takip etmek; kaydını tutmak", "keep track of + isim", "I use an app to keep track of my study hours.", "Çalışma saatlerimi takip etmek için bir uygulama kullanıyorum.", ""],
+  // v0.9.2
+  ["spend … on", "(zaman / para) …a harcamak", "spend + zaman / para + on + isim · spend + zaman + -ing", "I spend most of my money on books.", "Paramın çoğunu kitaplara harcıyorum.", "'spend for' yanlış. Zamanla -ing de olur: I spend hours reading."],
+  ["go on a trip", "geziye çıkmak; seyahate gitmek", "go on a trip / a holiday / a tour", "We went on a short trip to the coast.", "Kıyıya kısa bir geziye çıktık.", "'go to a trip' yanlış; ama yerle to: go to Egypt."],
+  ["make sure", "emin olmak; …ı garantiye almak", "make sure + cümle · make sure to + yalın fiil", "Make sure you bring your student ID.", "Öğrenci kimliğini getirdiğinden emin ol.", "Gelecek anlamında will gelmez: Make sure you call, 'make sure you will call' değil."],
 ]);
