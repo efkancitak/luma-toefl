@@ -60,6 +60,11 @@ Tarayıcıda 390 px ve 320 px'te denenenler:
 
 v0.3'te doğrulanmayanlar: **güncelleme bildirimi ve çevrimdışı açılış gerçek tarayıcıda denenmedi** (test tarayıcısı service worker kaydetmiyor; mantık birim testiyle çalıştırıldı). Paylaşım menüsüyle yedek, mikrofon ön hazırlığı ve ses seçimi yalnız gerçek iPhone'da doğrulanabilir.
 
+## v0.9.2 · 15 Aralık 2026 · genel TOEFL kalıpları
+
+- `npm test`: **142 test, 142 başarılı** (`tests/v9.test.mjs` içine v0.9.2 için bir test eklendi: yeni ifade işlevleri ve bağlaç işlevleri, nowadays uyarısı, yeni bağlaç kartlarının yazarak tamamlama maddesi, araç kutusu ve tartışma çerçevesi). `npm run check` ve `npm run release` çalıştırıldı.
+- İçerik özgündür, yapay zekâ desteğiyle yazıldı ve bir insan tarafından gözden geçirilmedi (`reviewStatus: unreviewed`).
+
 ## v0.9 · 27 Kasım 2026 · inceleme raporu düzeltmeleri
 
 Kaynak: `luma-toefl-v0.8-bulgular-ve-duzeltme-raporu.docx` (F01–F25) ve kullanıcının kararları: F01 uygulandı (toplam 20–30 yeni kart, tekrar yüküne göre azalır), bitiş tarihi 15 Ocak, F02 ek havuz kullanıcının seçimine bırakıldı, A2 kelimeler geri geldi (A1 yok), F06 değişmedi, F04 şıklı kartlar korunup şıksız tamamlama turu eklendi, F14 (doğal ses kayıtları) ve F21 (cevaba göre soru soran konuşma) yapılmadı.
