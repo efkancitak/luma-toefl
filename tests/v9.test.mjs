@@ -227,3 +227,30 @@ test("v0.9.1: the as … as family is taught (G8.1 table and drills) and studied
     assert.ok(fillItem(card), `${word} has a typed completion item`);
   }
 });
+
+test("v0.9.2: general TOEFL phrases and linkers (narration, habits, plans, hypotheticals, time, purpose, topic)", async () => {
+  const { PHRASES, PHRASE_FUNCTIONS } = await import("../data/speaking.js");
+  const { LINKERS, LINK_FUNCTIONS, SPEAKING_TOOLKIT, WRITING_FRAMES } = await import("../data/toolkit.js");
+  assert.ok(PHRASES.length >= 270, `${PHRASES.length} phrases`);
+  for (const fn of ["narrate", "habit", "future", "hypo", "clarify", "emphasis"]) {
+    assert.ok(PHRASE_FUNCTIONS[fn], fn);
+    assert.ok(PHRASES.filter((p) => p.function === fn).length >= 10, `${fn} has at least 10 phrases`);
+  }
+  const phrases = new Set(PHRASES.map((p) => p.phrase));
+  for (const phrase of ["To get there, I'm …-ing", "If I were in that situation, I would …", "It turned out that …", "I'd rather … than …", "I see where … is coming from, but …", "Or rather, …"]) assert.ok(phrases.has(phrase), phrase);
+  // Every new example sentence (ph135 on) starts with a capital letter and ends like a sentence.
+  for (const p of PHRASES.filter((x) => Number(x.id.slice(2)) >= 135)) assert.match(p.example, /^[A-Z"'].*[.!?]$/u, `${p.id} example`);
+
+  assert.ok(LINKERS.length >= 110, `${LINKERS.length} linkers`);
+  for (const fn of ["time", "purpose", "topic"]) assert.ok(LINK_FUNCTIONS[fn] && LINKERS.some((row) => row[1] === fn), fn);
+  const nowadays = DECK.find((c) => c.word === "nowadays");
+  assert.ok(nowadays?.link && /in nowadays/iu.test(nowadays.link.note), "nowadays warns about 'in nowadays'");
+  for (const word of ["because of", "in order to", "as for", "when it comes to", "by the time", "ever since", "in spite of", "as far as … is concerned", "while", "in terms of"]) {
+    const card = DECK.find((c) => c.word === word);
+    assert.ok(card?.link, `${word} is a linker card`);
+    assert.ok(fillItem({ ...card, example: card.link.example }), `${word} has a typed completion item`);
+  }
+  assert.ok(DECK.filter((c) => c.expr).some((c) => c.word === "spend … on"));
+  assert.ok(SPEAKING_TOOLKIT.find((g) => g.id === "if").items.some(([en]) => /^Once /u.test(en)), "once + present example");
+  assert.ok(WRITING_FRAMES.discussion.steps.find(([title]) => /Diğer öğrenci/u.test(title))[1].length >= 5);
+});
